@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Saint-Valentin pour toi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bonne Saint-Valentin, mon amour !</h1>
+        <p>Tu es celle qui illumine ma vie, et je voulais te le dire d'une manière spéciale...</p>
+        <a href="page2.html" class="button">Clique ici pour découvrir ma surprise</a>
+    </div>
+</body>
+</html>

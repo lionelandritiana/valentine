@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demande officielle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Demande officielle</h1>
+
+        <!-- Petit chat qui demande d'être son Valentin -->
+        <div id="chat-request">
+            <img src="images/chat.jpg" alt="Chat demandant d'être son Valentin" class="chat-image">
+        </div>
+
+        <p>Irinah Manjakely, veux-tu être ma valentine ?</p>
+        <div class="buttons">
+            <button class="yes-button" onclick="handleChoice('yes')">Oui</button>
+            <button class="no-button" onclick="handleChoice('no')">Non</button>
+        </div>
+
+        <!-- Résultat après le clic -->
+        <div id="result"></div>
+
+        <!-- Messages après chaque clic sur "Non" -->
+        <div id="messages"></div>
+
+        <!-- Images associées aux clics -->
+        <div id="images"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
